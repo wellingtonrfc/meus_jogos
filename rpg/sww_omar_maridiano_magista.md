@@ -18,8 +18,8 @@
 | :--- | :---: | :---: | :--- |
 | **Força** | **10** | **0** | Resistência física e esforço bruto |
 | **Agilidade** | **10** | **0** | Iniciativa e esquiva manual |
-| **Intelecto** | **11** | **+1** | Conhecimento arcano, percepção e feitiços de Piromancia |
-| **Vontade** | **12** | **+2** | Poder mental, foco arcano e feitiços de Hidromancia |
+| **Intelecto** | **12** | **+2** | Conhecimento arcano, percepção e feitiços de Piromancia |
+| **Vontade** | **11** | **+1** | Poder mental, foco arcano e feitiços de Hidromancia |
 
 ### Estatísticas Secundárias
 
