@@ -14,7 +14,7 @@ O cenário do jogo é marcado por uma era sombria, terrível e de guerra constan
 
 Neste universo implacável, os jogadores podem encarnar uma imensa variedade de arquétipos, desde os formidáveis guerreiros geneticamente modificados conhecidos como Space Marines, agentes da Inquisição e clérigos fervorosos, até sobreviventes do submundo ou raças alienígenas como os orgulhosos Aeldari e os brutais Orks. As histórias variam desde a investigação de ruínas antigas e esquemas sombrios até o combate visceral, que é retratado como uma exibição selvagem e ultraviolenta de carnificina. Utilizando os recursos de "Ira" e "Glória" (Wrath & Glory), os personagens podem superar as probabilidades, alterar o destino de seus testes e protagonizar épicos contos de heroísmo e sacrifício contra a escuridão do universo.
 
-- Personagem de Julho/2026: [Fafnir Nocturnus](./rpg/fafnir_nocturnus_psyker.md "Fafnir Nocturnus")
+- Personagem de Julho/2026: [Fafnir Nocturnus](./rpg/warhammer40k_fafnir_nocturnus_psyker.md "Fafnir Nocturnus")
 
 ### Alien
 
@@ -24,9 +24,9 @@ A **construção dos personagens** reflete a vida de trabalhadores comuns diante
 
 O grande diferencial da experiência é o seu aclamado sistema de Estresse e Pânico, que traduz o desgaste psicológico dos personagens à medida que o terror se aproxima. Conforme a pressão aumenta, os personagens acumulam tensão, o que inicialmente os torna mais focados e eficientes, mas logo cobra um preço alto; se o medo ultrapassar o limite suportável, o pavor assume o controle, levando a reações desesperadas como paralisia física, fuga cega, gritos que revelam posições ou surtos de violência involuntária. É uma dinâmica narrativa brilhante que captura perfeitamente o desespero de enfrentar as ameaças biológicas mais letais do cosmos e a ganância fria das megacorporações.
 
-- Personagem de Agosto/2026: [Kayla Rey](./rpg/kayla_rye_roughneck.md "Kayla Rey")
+- Personagem de Agosto/2026: [Kayla Rey](./rpg/alien_kayla_rye_roughneck.md "Kayla Rey")
 
-### Dagger Heart
+### DaggerHeart
 
 **Daggerheart** é um RPG de mesa colaborativo de fantasia heróica que prioriza a construção narrativa compartilhada e batalhas dinâmicas. Enquanto os jogadores interpretam personagens definidos por suas classes, ancestralidades e comunidades, o Mestre conduz o mundo e os adversários, criando uma experiência flexível focada no desenvolvimento emocional e nas escolhas do grupo.
 
@@ -34,7 +34,27 @@ A mecânica central do jogo é baseada nos **Dados de Dualidade**: dois dados de
 
 A personalização e progressão dos heróis utiliza baralhos de cartas de **Domínio**, que fornecem feitiços e talentos moldáveis conforme o personagem sobe de nível. Aliado a um sistema tático de gestão de recursos — composto por Pontos de Vida, Fadiga e Armadura —, o jogo oferece um combate ágil e orgânico sem a necessidade de turnos engessados ou tabuleiros obrigatórios.
 
-- Personagem de Setembro/2026: [Hadron Crest](./rpg/hadron_crest_mago.md "Hadron Crest")
+- Personagem de Setembro/2026: [Hadron Crest](./rpg/daggerheart_hadron_crest_mago.md "Hadron Crest")
+
+### Mago: A Ascensão
+
+**Mago: A Ascensão** é um RPG focado na estética **Punk-Gótico**, ambientado no **Mundo de Trevas** — um reflexo sombrio da nossa realidade onde a decadência urbana, a violência e o poder corporativo se misturam ao niilismo de uma sociedade desencantada. Nas frestas dessa fachada fria e racional, esconde-se um universo secreto de maravilhas e horrores, no qual rituais ocultos, reinos espirituais e antigas conspirações operam longe dos olhos dos mortais comuns.
+
+A temática principal gira em torno da **vontade, crença e disputa pela própria realidade**. Como jogador, você interpreta um **Desperto**: alguém que abriu os olhos para a verdade e aprendeu a moldar o cosmos por meio de sua vontade iluminada e de seu **Arete**. O grande conflito do cenário é a **Guerra pela Ascensão** contra a **Tecnocracia**, uma facção que impôs um **Consenso** científico e estático sobre a humanidade, forçando os magos das Tradições a agirem com extrema sutileza para não sofrerem o **Paradoxo** — a reação violenta da realidade contra feitiços ostensivos.
+
+No plano pessoal e de interpretação, a narrativa aborda o perigo da **Hubris** (a arrogância mística) e o drama da **Ascensão Pessoal**. Em um milênio no qual a magia parece sufocada pela complacência moderna, a jornada do seu personagem é um ato de profunda rebeldia e disciplina: um esforço constante para **superar as próprias falhas internas e evoluir o espírito**, mantendo viva a chama da esperança e da transformação em meio à escuridão.
+
+- Personagem de Outubro/2026: [Pedro Silva](./rpg/mago_ascensao_pedro_silva_verbena.md "Pedro Silva")
+
+### Shadow of the Weird Wizard
+
+**Shadow of the Weird Wizard** é um RPG de **fantasia heroica com tom de "fantasia cinzenta"**, servindo como sucessor espiritual de *Shadow of the Demon Lord*, porém com um foco mais solar, otimista e voltado ao heroísmo. A ambientação se passa no mundo de Terre, especificamente na região dos **Confins e nas misteriosas Novas Terras**, um continente repleto de maravilhas bizarras e perigos exóticos deixados para trás após o repentino e enigmático desaparecimento do temido **Mago Estranho**. O cenário combina a exploração de ruínas de impérios caídos com a presença marcante de magia, povos ancestrais, fadas e criaturas mecânicas.
+
+Mecanicamente, o jogo utiliza um **sistema d20 fluido e acessível** voltado para a agilidade nas sessões. As rolagens de teste e ataque contrapõem o d20 contra atributos ou valores de Defesa do alvo, utilizando a mecânica central de **Dádivas e Reveses** (dados d6 adicionais cujos resultados somam ou subtraem da rolagem principal) para substituir modificadores numéricos complexos. O combate é tático, estruturado em rodadas dinâmicas e focado na cooperação do grupo, na gestão de recursos e no controle de aflições e condições de terreno.
+
+A progressão dos personagens ocorre do Nível 1 ao 10 por meio de um **sistema modular de Trilhas**, dividindo a carreira do herói em três fases: **Trilha de Novato** (Nível 1), **Trilha de Especialista** (Nível 3) e **Trilha de Mestre** (Nível 7). Essa estrutura oferece enorme liberdade de customização, permitindo combinar habilidades de combate com dezenas de **Tradições Mágicas** e talentos únicos, transformando simples aventureiros em algumas das figuras mais influentes e poderosas do mundo
+
+- Personagem de Novembro/2026: [Omar Marridiano](./rpg/sww_omar_marridiano_magista.md "Omar Marridiano")
 
 ## Magic
 

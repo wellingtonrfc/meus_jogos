@@ -1,6 +1,6 @@
 # Fafnir Nocturnus
 
-![Imagem de Fafnir Nocturnus](./imagens/personagem_retrato.png "Fafnir Nocturnus")
+![Imagem de Fafnir Nocturnus](./imagens/warhammer40k_fafnir__personagem_retrato.png "Fafnir Nocturnus")
 
 ## História
 
@@ -117,11 +117,11 @@ Hoje, com 54 anos, Fafnir Nocturnus serve na Vanguarda de Varonius, um Psyker fo
 
 ### O Embate contra a Abominação
 
-![Criatura  abominável](./imagens/criatura.jpg "Criatura Abominável")
+![Criatura  abominável](./imagens/warhammer40k_fafnir__criatura.jpg "Criatura Abominável")
 
 O destino de Fafnir mudou permanentemente durante uma incursão. Frente a uma criatura, Fafnir enfrentou o ápice da fúria e o poder de uam abominação. No clímax do embate, a criatura desferiu um golpe devastador que resultou em uma **Ferida Memorável** catastrófica: sua mandíbula foi estilhaçada, reduzida a fragmentos de osso e carne pendente. Tecnicamente, Nocturnus falhou em seu teste inicial de **Resistência (T)** devido à magnitude do trauma, mas foi sua **Resiliência** de sobrevivente que lhe permitiu ignorar a agonia e o choque sistêmico, recusando-se a morrer e permitir que seus aliados costurassem seu rosto em uma tentativa desesperada de o salvar.
 
-![Cicatrizes de Fafnir Nocturnus](./imagens/personagem_mandibula_retrato.png "Fafnir Nocturnus com ferida memorável na mandíbula")
+![Cicatrizes de Fafnir Nocturnus](./imagens/warhammer40k_fafnir__personagem_mandibula_retrato.png "Fafnir Nocturnus com ferida memorável na mandíbula")
 
 ### Reconstrução sem Anestésicos
 
@@ -130,7 +130,7 @@ sob a supervisão de um Tecnosacerdote do Culto Mechanicus e um Boticário da fr
 
 Hoje, o som rítmico do seu respirador é a sua âncora trazendo a mesma paz de quando ele era apenas um bebê na incubadora. Fafnir Nocturnus alcançou uma **Concentração Absoluta**, **Chamas** mais letais, **Imunidade à Dor**, **Campo de Força** inquebrável, maior **Fôlego** e **Resistência a Toxinas**.
 
-![Fafnir Nocturnus evoluído](./imagens/personagem_respirador_retrato.png "Fafnir Nocturnus com resprador augmético e campo de força")
+![Fafnir Nocturnus evoluído](./imagens/warhammer40k_fafnir__personagem_respirador_retrato.png "Fafnir Nocturnus com resprador augmético e campo de força")
 
 ### Características adquiridas
 
