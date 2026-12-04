@@ -56,6 +56,16 @@ A progressão dos personagens ocorre do Nível 1 ao 10 por meio de um **sistema 
 
 - Personagem de Novembro/2026: [Omar Marridiano](./rpg/sww_omar_marridiano_magista.md "Omar Marridiano")
 
+## Lancer
+
+**Lancer** é um jogo de RPG de ficção científica ambientado no ano 5016u, no qual a humanidade vive sob a tutela da União (*Union*), uma sociedade galáctica pautada por pilares utópicos e pela pós-escassez no Núcleo Galáctico. Contudo, nas fronteiras da Diáspora humana, a utopia ainda está em disputa contra conflitos corporativos, guerras coloniais e ameaças paracausais. Nesse cenário, os jogadores interpretam **Lancers**, pilotos de elite da cavalaria mecanizada considerados cavaleiros do futuro, acionados para intervir nas crises mais perigosas da galáxia ao comando de colossos blindados.
+
+A mecânica do jogo divide-se de forma clara entre o **jogo narrativo** e o **combate tático de mechas**. Fora dos robôs, a interpretação é fluida e focada no drama dos pilotos, utilizando testes simples de d20 acrescidos dos bônus de *Gatilhos* (perícias e história do piloto). Já no combate de mechas, o sistema transforma-se em um combate tático por turnos em mapas quadriculados ou hexagonais, exigindo gerenciamento cuidadoso de movimento, cobertura, ataques físicos ou tecnológicos (*Invadir*) e o controle de variáveis do reator, como *Calor*, *Estrutura* e *Estresse*.
+
+Uma das características mais marcantes de Lancer é o seu sistema modular de progressão baseado em **Níveis de Licença (NL)**, onde os jogadores não gerenciam moedas tradicionais, mas sim o direito de imprimir equipamentos e chassis via tecnologia 3D de grandes fabricantes galácticos (SMG, EIP-EN, SSC, HÓRUS e Arsenal Harrison). Isso possibilita combinar livremente chassis, armas, drones, sistemas de IA e módulos de guerra eletrônica de diferentes licenças, permitindo a criação de *builds* de robôs altamente personalizadas e diversificadas.
+
+- Personagem de Novembro/2026: [Hristofer Faith](./rpg/lancer_hristofer_faith_hacker.md "Hristofer Faith")
+
 ## Magic
 
 Magic é um jogo de cartas colecionáveis com partidas repletas de diversão e estratégia, para jogar com amigos de todas as idades. Ideal para construtores de mundos, fãs de narrativas e entusiastas de jogos, Magic tem algo para todos, com inúmeras formas de jogar. Quer você esteja na mesa da cozinha, jogando on-line ou participando de batalhas em competições de alto nível, haverá sempre um lugar para você no mundo de [Magic: The Gathering](https://magic.wizards.com/pt-BR/intro "Magic: The Gathering").
