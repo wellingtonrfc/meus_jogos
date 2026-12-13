@@ -2,6 +2,8 @@
 
 **Ancestralidade:** Jann  
 **Trilha de Novato (Nível 1):** Magista  
+**Trilha de Especialista (Nível 3):** Mago  
+**Trilha de Mestre (Nível 7):** Arquimago  
 **Profissão:** Marujo / Mágico Aprendiz  
 **Fonte de Magia:** Aprendizado Arcano em Navios Mercantes (Mestre Navegador)  
 
@@ -18,8 +20,8 @@
 | :--- | :---: | :---: | :--- |
 | **Força** | **10** | **0** | Resistência física e esforço bruto |
 | **Agilidade** | **10** | **0** | Iniciativa e esquiva manual |
-| **Intelecto** | **12** | **+2** | Conhecimento arcano, percepção e feitiços de Piromancia |
-| **Vontade** | **11** | **+1** | Poder mental, foco arcano e feitiços de Hidromancia |
+| **Inteligência** | **11** | **+1** | Conhecimento arcano, percepção e feitiços de Piromancia |
+| **Vontade** | **12** | **+2** | Poder mental, foco arcano e feitiços de Hidromancia |
 
 ### Estatísticas Secundárias
 
@@ -34,10 +36,10 @@
 ## 3. Traços de Ancestralidade (Jann)
 
 * **Afinidade Elemental:** No início do seu turno (sem gastar ação), você pode alternar seu estado elemental entre um dos quatro elementos:
-  * 💧 **Água:** Concede a capacidade de respirar debaixo d'água e o traço *Escorregadio*. Garante **1 dádiva em rolagens de Vontade**.
-  * 🔥 **Fogo:** Envolve seu corpo em chamas inofensivas para você. Adiciona **+1d6 de dano de fogo** aos seus ataques corpo a corpo e garante **1 dádiva em rolagens de Intelecto**.
-  * 🌬️ **Ar:** Aumenta sua Velocidade em +2 e concede o traço *Passos Longos*. Garante **1 dádiva em rolagens de Agilidade**.
-  * 🪨 **Terra:** Cobre seu corpo com rochas flexíveis. Concede **+3 de Defesa Natural** (Defesa 12) e **+5 de Vida Bônus** (Vida 17). Garante **1 dádiva em rolagens de Força**.
+  * 💧 **Água:** Concede a capacidade de respirar debaixo d'água e o traço *Escorregadio*.
+  * 🔥 **Fogo:** Envolve seu corpo em chamas inofensivas para você. Adiciona **+1d6 de dano de fogo** aos seus ataques corpo a corpo.
+  * 🌬️ **Ar:** Aumenta sua Velocidade em +2 e concede o traço *Passos Longos*.
+  * 🪨 **Terra:** Cobre seu corpo com rochas flexíveis. Concede **+3 de Defesa Natural** (Defesa 12) e **+5 de Vida Bônus** (Vida 17).
 
 ## 4. Talentos da Trilha (Magista - Nível 1)
 
@@ -50,23 +52,23 @@
 
 ### Tradição: Piromancia
 
-* **Talento Inato — Dedo de Fogo:** Dispara um jato de fogo a até 10m (Intelecto/Vontade vs Agilidade), causando **2d6 de dano de fogo** e mantendo a ponta do dedo acesa como tocha por 1 minuto.
-* **Feitiço 1 — Jato de Chamas** *(3 conjurações)*:
-  * *Alcance:* 15 metros.
-  * *Efeito:* Teste de Vontade vs Agilidade. Causa **2d6 de dano de fogo** a uma criatura e a deixa **incendiada** se ela fracassar.
-* **Feitiço 2 — Jorro de Brasas** *(3 conjurações, reação)*:
-  * *Alcance:* 15 metros.
-  * *Efeito:* Dispara uma rajada de brasas e fagulhas incandescentes contra o alvo (Vontade vs Agilidade), causando **3d6 de dano de fogo**.
+* **Talento Inato — Dedo de Fogo (Mágico):** Com uma ação, testa Vontade contra a Agilidade de uma criatura a até 10 metros. Em sucesso, causa **2d6 de dano** (**3d6** no nível 3, **7d6** no nível 7); no crítico, o alvo também fica *incendiado* (sorte encerra). A chama na ponta do dedo serve de iluminação.
+* **Feitiço 1 — Jato de Chamas** *(Piromancia Novato, 3 conjurações)*:
+  * **Alcance:** 15 metros.
+  * **Efeito:** Causa **2d6 de dano** a uma criatura; um sucesso de Vontade contra a Agilidade dela também a deixa *incendiada* (sorte encerra).
+* **Feitiço 2 — Jorro de Brasas** *(Piromancia Novato, 1 conjuração, reação)*:
+  * *Gatilho:* Ser atacado por uma criatura a até 5 metros.
+  * **Efeito:** Causa **2d6 de dano** à criatura. Se ela falhar em Agilidade, fica *cega* até o começo do próximo turno dela.
 
 ### Tradição: Hidromancia
 
-* **Talento Inato — Jato de Pressão:** Dispara um jato de água pressurizada a até 10m (Vontade vs Força), causando **1d6 de dano** e empurrando o alvo em até 5 metros.
-* **Feitiço 3 — Água-Viva Voadora** *(3 conjurações)*:
-  * *Alcance:* 15 metros.
-  * *Efeito:* Invoca uma água-viva mística que atinge o alvo (Vontade vs Agilidade), causando **5d6 de dano**. Em caso de sucesso crítico do conjurador, deixa o alvo *restringido* e *envenenado*.
-* **Feitiço 4 — Criar Nuvens** *(1 conjuração)*:
-  * *Alcance:* O céu (1 km de altitude) | *Duração:* 1 hora (extensível até 24h).
-  * *Efeito:* Forma nuvens espessas que provocam chuva, granizo ou neve, extinguindo chamas comuns, dispersando vapores, limpando rastros e criando obscurecimento moderado na área.
+* **Talento Inato — Jato de Pressão (Mágico):** Com uma ação, testa Vontade contra a Força de uma criatura ou objeto a até 10 metros. Em sucesso, empurra o alvo até 5 metros e causa **1d6 de dano** (**3d6** no nível 3, **7d6** no nível 7); o crítico soma **1d6**.
+* **Feitiço 3 — Água-Viva Voadora** *(Hidromancia Novato, 3 conjurações)*:
+  * **Alcance:** 15 metros.
+  * **Efeito:** Um sucesso de Vontade contra a Agilidade do alvo faz a água-viva causar **5d6 de dano**. No crítico, ele também fica *restringido* e *envenenado* (sorte encerra ambas).
+* **Feitiço 4 — Criar Nuvens** *(Hidromancia Novato, 1 conjuração)*:
+  * **Alcance:** O céu (1 km de altitude) | *Duração:* 1 hora (extensível até 24h).
+  * **Efeito:** Forma nuvens espessas que provocam chuva, granizo ou neve, extinguindo chamas comuns, dispersando vapores, limpando rastros e criando obscurecimento moderado na área.
 
 ## 6. Inventário e Equipamento
 
@@ -79,7 +81,7 @@
 
 ### Itens de Aventura e Magia
 
-* **Implemento Mágico:** Colar com Amuleto de Bronze e Vapor (1 carga).
+* **Implemento Mágico:** Colar com Amuleto de Bronze e Vapor (1 carga por nível).
 * **Mochila de Lona:** Capacidade para 8 volumes.
 * **Cantil de Couro:** Repleto de água fresca.
 * **Provisões de Viagem:** Rações secas marítimas.
@@ -99,131 +101,211 @@ Com o desembarque nos Confins e meu treinamento concluído, deixei os navios par
 
 ## 8. Evolução
 
+**Progressão pelas regras do livro:** Magista nos níveis 1, 2 e 5; Mago nos níveis 3, 4, 6 e 9; Arquimago nos níveis 7, 8 e 10. Os quatro elementais ocupam as escolhas de Mestre dos níveis 7, 8, 9 e 10.
+
 ### Nível 2 (Magista)
 
 * **Vida:** +2
 * **Nova Tradição Descoberta:** **Aeromancia** *(Consolida 3 dos 4 elementos)*.
 * **Talento de Classe — Recuperação Mágica:** Uma vez por descanso, gasta 1 ação para curar metade do seu total de dano e restaurar todas as conjurações gastas de todos os seus feitiços de novato.
-* **Novos Feitiços de Novato:** +2 feitiços das tradições conhecidas.
+* **Feitiços Aprendidos:** Dois de novato.
+
+#### Tradição: Aeromancia
+
+* **Talento Inato — Choque (Mágico):** Com uma ação, testa Vontade com **1 dádiva** contra a Agilidade de uma criatura ou objeto a até 10 metros. Em sucesso, causa **1d6 de dano** (**2d6** no nível 3, **5d6** no nível 7) e deixa o alvo *confuso* até o final do próximo turno dele. O crítico soma **1d6** de dano extra.
+* **Feitiço — Sopro de Vento** *(Aeromancia Novato; 3 conjurações)*:
+  * **Alcance:** 10 metros.
+  * **Alvo:** Uma criatura ou objeto.
+  * **Efeito:** Contra uma criatura, um sucesso de Vontade contra Força causa **1d6 de dano**, derruba o alvo e o empurra **1d6 metros**; o crítico soma **1d6 de dano extra**. Contra um objeto, causa **2d6 de dano** se ele estiver preso ou o empurra **1d6 metros** se estiver solto.
 
 ### Nível 3 (Trilha de Especialista — Mago)
 
-* **Atributos:** +1 em dois atributos.
+* **Atributos:** +1 em dois atributos (Inteligência e Vontade).
 * **Vida:** +4
 * **Idioma:** um
-* **Feitiços:** +2 feitiços de especialista.
 * **4ª Tradição Descoberta:** **Geomancia** *(Consolida o domínio completo dos 4 Elementos: Fogo, Água, Ar e Terra)*.
-* **Talento de Especialista — Grimório de Mago:** Omar adquire um grimório contendo **4 feitiços de novato de qualquer tradição** (mesmo não descobertas), permitindo estudá-los e prepará-los após cada repouso.
+* **Talento de Especialista — Grimório de Mago (Mágico):** O livro reúne os feitiços aprendidos e **quatro escolhas adicionais de Novato** de quaisquer tradições. Enquanto o carrega, tem **1 dádiva** em rolagens de Inteligência, impõe **1 revés** a rolagens contra seu Inteligência e é imune a *Inteligência Debilitado*.
+* **Feitiços Aprendidos:** Dois de Especialista.
+  * **Dom das Chamas** *(Piromancia Especialista, 3 conjurações, reação)*: 
+    * **Alvo:** O conjurador.
+    * **Efeito:** Reação após se mover 1 metro. Por 1 hora,  emite luz plena, fica imune a dano de fogo e frio e ignora a exposição ao clima. Um inimigo que o toque sofre **2d6 de dano** se falhar em sorte.
+  * **Encher os Pulmões** *(Hidromancia Especialista, 3 conjurações)*:
+    * **Alcance:** 10 metros.
+    * **Alvo:** Uma criatura que respire ar.
+    * **Efeito:** Sofre **2d6 de dano** e começa a sufocar. O sufocamento encerra se passar em uma rolagem de Força com **1 revés**.
+  
+#### Tradição: Geomancia
+
+* **Talento Inato — Mão Pesada (Mágico):** Com uma ação, cria um punho de terra ou pedra e testa Vontade contra a Agilidade do alvo. Em sucesso, causa **3d6 de dano** (**7d6** no nível 7); no crítico, também deixa o alvo *prostrado*.
+* **Feitiço — Espinho Empalador** *(Geomancia Novato, 3 conjurações)*:
+  * **Alcance:** 10 metros.
+  * **Alvo:** Uma criatura ou objeto no chão.
+  * **Efeito:** Um espinho de pedra irrompe do solo sob o alvo e causa **3d6 de dano**, e o alvo fica *lento* até o final do seu próximo turno.
 
 #### Grimório de Mago:
 
-Permite aprender feitiços de qualquer tradição, mesmo que não tenham sido descobertas, e prepará-los após cada repouso, sendo:
+As adições ao livro podem vir de tradições não descobertas, mas não são aprendidas automaticamente. Depois de repousar e estudar o grimório por 1 hora, pode trocar um feitiço aprendido por outro do mesmo estágio no livro, ou trocar um de Especialista por dois de Novato (ou vice-versa). A troca vale até que ele use o talento para trocar novamente.
 
-* Nivel 3:4 de novato
-* Nível 4:+1 de especialista
-* Nivel 6:+1 de especialista
-* Nível 9:+1 de mestre
+* **Nível 3:** Quatro escolhas adicionais de Novato.
+* **Níveis 4 e 6:** Um feitiço adicional de Especialista em cada nível.
+* **Nível 9:** Um feitiço adicional de Mestre.
 
-##### Feitiços do Grimório de Mago:
+##### Escolhas adicionais de Novato do grimório:
 
-1. **Cura Psíquica** *(Tradição: Psicomancia | Novato)*
-   * *Alcance:* Pessoal (Você)
-   * *Conjurações:* **3 conjurações por descanso**.
-   * *Efeito:* O conjurador domina o próprio corpo através do intelecto e **cura 3d6 de dano** OU **recupera 1d6 de Vida**. Garante total independência e auto-sustento em combates solo ou tempestades.
+1. **Cura Psíquica 2x** *(Psicomancia Novato, 6 conjurações - 3 por seleção)*:
+   * **Alvo:** O conjurador.
+   * **Efeito:** O conjurador domina o próprio corpo através do Inteligência e **cura 3d6 de dano** OU **recupera 1d6 de Vida**.
 
-2. **Sílaba Curativa** *(Tradição: Evocação | Novato)*
-   * *Alcance:* 3m (sussurro), 10m (fala) ou 60m (grito)
-   * *Conjurações:* **2 conjurações no Nível 3** (escala para 4 no Nível 7).
-   * *Custo de Ação:* **Nenhum!** (Conjurado livremente no seu turno apenas pronunciando a palavra).
-   * *Efeito:* Cura **1d6 de dano** (sussurro), **2d6 de dano** (fala) ou **3d6 de dano** (grito) em **todos os aliados na área**. *(Nota: Por ser uma Evocação, afeta apenas os aliados, preservando os recursos do grupo).*
+2. **Sílaba Curativa** *(Evocação Novato, 2 conjurações no Nível 3)*:
+   * **Área:** Espaço de Tamanho 3 (sussurro), 10 (fala) ou 60 (grito).
+   * **Alvo:** As criaturas na área que ouvirem a sílaba.
+   * **Custo de Ação:** Nenhum no próprio turno se não estiver *atordoado*, *confuso*, *controlado* ou *inconsciente*.
+   * **Efeito:** As criaturas na área que ouvirem a sílaba, **exceto o conjurador**, curam **1d6** (sussurro), **2d6** (fala) ou **3d6 de dano** (grito).
 
-3. **Sílaba Fortalecedora 2x** *(Tradição: Evocação | Novato)*
-   * *Alcance:* 3m, 10m ou 60m
-   * *Conjurações:* 4 (2 por seleção no nível 3).
-   * *Custo de Ação:* **Nenhum!** (Conjurado livremente no seu turno).
-   * *Efeito:* Todos os aliados na área recebem **+1 dádiva** (sussurro), **+2 dádivas** (fala) ou **+3 dádivas** (grito) em todas as rolagens de atributo até o final do turno.
+3. **Sílaba Fortalecedora** *(Evocação Novato, 2 conjurações no Nível 3)*:
+   * **Área:** Espaço de Tamanho 3 (sussurro), 10 (fala) ou 60 (grito).
+   * **Alvo:** As criaturas na área que ouvirem a sílaba.
+   * **Custo de Ação:** Nenhum no próprio turno se não estiver *atordoado*, *confuso*, *controlado* ou *inconsciente*.
+   * **Efeito:** As criaturas na área que ouvirem a sílaba, **exceto o conjurador**, rolam atributos com **1 dádiva** (sussurro), **2 dádivas** (fala) ou **3 dádivas** (grito) até o final do turno do conjurador.
+
+> Observação: Evocação exige aguardar até o começo do próximo turno entre conjurações.
 
 ### 📘 Nível 4: Avanço do Mago (Especialista)
 
 * **Vida:** +4
 * **Talento de Classe — Visão de Mago (Mágico):**
   * *Funcionamento:* Com uma ação (ou reação ao ver uma criatura/objeto), você enxerga auras mágicas ao redor de alvos, locais, feitiços ativos, criaturas conjuradas, invisíveis e seres do outro mundo (anjos, demônios, fadas, mortos-vivos). Revela criaturas invisíveis e impede que se escondam de você por 1 hora.
-  * *Usos:* 2 vezes por descanso (metade do nível do personagem).
-* **Grimório e Feitiços:**
-  * **Expansão do Grimório:** Adiciona **1 feitiço de estágio Especialista** de qualquer tradição ao seu Grimório.
-  * **Novo Feitiço Aprendido:** Aprende **1 feitiço** Especialista de qualquer uma das suas tradições descobertas (*Piromancia, Hidromancia, Aeromancia ou Geomancia*).
+  * *Usos:* metade do nível do personagem (2 usos).
+* **Expansão do Grimório:** 1 feitiço adicional de Especialista.
+  * **Feitico Cura Moderada** *(Alteração Especialista, 3 conjurações)*:
+    * **Alcance:** 5 metros
+    * **Alvo:** Uma criatura.
+    * **Efeito:** Cura **6d6 de dano**.
+* **Feitiços Aprendidos:** um de Especialista.
+  * **Relâmpago** *(Aeromancia Especialista, 3 conjurações)*:
+    * **Alcance:** Uma criatura ou objeto a 30 metros
+    * **Alvo:** Uma criatura ou objeto no alcance.
+    * **Efeito:** Arremessa um relâmpago estrondoso da sua mão. O alvo sofre 4d6 de dano. Em seguida, faça uma rolagem de Vontade com 1 dádiva contra a Agilidade do alvo. Em um sucesso, o alvo sofre 4d6 de dano extra. Em um sucesso crítico, o alvo também fica incendiado e vulnerável (sorte encerra ambos).
 
 ### 📜 Nível 5: Avanço do Magista (Novato)
 
 * **Vida:** +2
 * **Aprimoramento de Classe — Recuperação Mágica Potencializada:** recupera 1 conjuração gasta de um feitiço de Especialista.
   * **Especialidade em magia:** quando conjurar um feitiço que exigir uma jogada de atributo, rola com 1 dádiva. Quando conjurar um feitiço que permita uma criatura afetada fazer uma jogada de atributo ou de sorte, a criatura sofre 1 revés na rolagem da criatura.
-* **Novo Feitiço Aprendido:** Aprende **1 feitiço de estágio Especialista** de qualquer tradição descoberta.
+* **Feitiços Aprendidos:** um de Especialista.
+  * **Magnetizar Metal** *(Geomancia Especialista, 1 conjuração)*:
+    * **Alcance:** Um objeto comum de metal de Tamanho 3 ou menor a 30 metros de distância
+    * **Alvo:** Um objeto comum de metal de até Tamanho 3 no alcance.
+    * **Duração:** 1 hora
+    * **Efeito:** O alvo exerce um forte campo magnético. Aplique os seguintes efeitos quando você conjurar o feitiço e novamente no início de cada um dos seus turnos.
+      * Cada objeto solto de metal a 15 metros de distância do alvo desliza 5 metros na direção do alvo.
+      * Cada criatura a até 15 metros de distância do alvo e que estiver segurando um objeto de metal faz uma rolagem de Força com 1 revés. Em um fracasso, o objeto é arrancado da mão da criatura e voa na direção do alvo até não poder se aproximar mais. Todas as criaturas a 5 metros de distância do alvo fazem uma rolagem de sorte. Em um fracasso, a criatura é atingida pelo objeto voador e sofre 1d6 de dano.
+      * Cada criatura a até 15 metros de distância do alvo e que estiver usando armadura média ou pesada faz uma rolagem de Força com 1 revés, ou 2 reveses para armadura pesada. Em um fracasso, a força magnética arrasta a criatura 5 metros na direção do alvo. Se a criatura for impedida de se mover os 5 metros completos dessa forma, mas entrar em contato com o alvo, o impacto causa 2d6 de dano à criatura.
+      * Qualquer criatura de metal ou usando armadura média ou pesada e que esteja a até 5 metros de distância do alvo fica restringida até a criatura superar a aflição com uma rolagem bem-sucedida de Força com 1 revés.
+      * Criaturas a até 15 metros de distância do alvo fazem rolagens de ataque com armas ou munição de metal com 1 revés.
+      * Uma criatura de metal ou usando armadura média ou pesada trata o chão a até 15 metros de distância do alvo como terreno difícil. Se a criatura ficar prostrada, ela desliza 5 metros na direção do alvo.
+      * Ataques à distância usando armas de arremesso de metal e projéteis de metal contra alvos a até 3 metros de distância do alvo do feitiço causam 1d6 de dano extra.
 
 ### 📕 Nível 6: Maestria de Mago (Especialista)
 
 * **Vida:** +4
 * **Talento de Classe — Queimar a Página:**
-  * *Funcionamento:* Segurando seu Grimório, você pode usar 1 ação para conjurar qualquer feitiço registrado nele sem gastar suas conjurações diárias normais (como se estivesse utilizando um pergaminho arcano). Após a conjuração, essa página fica temporariamente indisponível no livro até o seu próximo descanso.
-* **Grimório e Feitiços:**
-  * **Expansão do Grimório:** Adiciona mais **1 feitiço de estágio Especialista** ao Grimório.
-  * **Novo Feitiço Aprendido:** Aprende **1 feitiço de estágio Especialista** de qualquer tradição descoberta.
+  * *Funcionamento:* Segurando seu Grimório, você pode usar 1 ação para conjurar um feitiço registrado nele como uma inscrição, sem gastar suas conjurações normais. Se não conhecer o feitiço, faz o teste de Inteligência previsto para inscrições, com risco de acidente no fracasso. Ao usar o talento, o feitiço desaparece do livro até o próximo repouso.
+* **Expansão do Grimório:** 1 feitiço adicional de Especialista.
+  * **Feitico Cura Moderada** *(Alteração Especialista, 6 conjurações)*:
+    * **Alcance:** 5 metros
+    * **Alvo:** Uma criatura.
+    * **Efeito:** Cura **6d6 de dano**.
+* **Feitiços Aprendidos:** um de Especialista.
+  * **Erupção** *(Piromancia Especialista, 3 conjurações reação)*:
+    * **Alcance:** 5 metros
+    * **Alvo:** Até 3 criaturas ou objetos no alcance.
+    * **Efeito:** Chamas e detritos irrompem do chão sob cada um dos alvos. Um objeto-alvo sofre 3d6 de dano. Uma criatura-alvo faz uma rolagem de Agilidade com 1 revés. Em um fracasso, ela sofre 3d6 de dano.
 
-### 🎓 Nível 7 (Trilha de Mestre — Acadêmico)
+### 🎓 Nível 7 (Trilha de Mestre — Arquimago)
 
-* **Aumento de Atributos:** Aumente **três atributos em +1 ponto cada** *(Sugestão: Intelecto e Vontade, e outro à escolha)*.
-* **Vida:** +12
-* **Bônus de Dano:** **+1d6**.
-* **Idiomas:** Aprende **3 novos idiomas** à sua escolha.
-* **Talento da Trilha — Erudição:**
-  * *Resistência e Conhecimento:* Você faz todas as rolagens de Intelecto com **1 dádiva** e impõe **1 revés em rolagens feitas contra o seu Intelecto**.
-  * *Perícia Profissional:* Ao fazer qualquer rolagem de atributo que envolva sua Profissão (*Marujo / Mago / Mágico Aprendiz*), você pode usar seu Intelecto no lugar do atributo normal.
-  * *Ataques com Intelecto:* Uma vez por rodada, ao realizar uma rolagem de ataque (seja com arma corpo a corpo, à distância ou feitiço), você pode **substituir o atributo exigido pelo seu Intelecto**.
+* **Aumento de Atributos:** Aumente **três atributos em +1 ponto cada** *(Força, Inteligência e Vontade)*.
+* **Vida:** +6
+* **Idiomas:** Um novo idioma à sua escolha.
+* **Talento de Classe — Feitiços de Assinatura (Mágico):** Escolha dois feitiços de Novato aprendidos. Ao conjurar um deles, faça uma rolagem de sorte; em um sucesso, recupere a conjuração gasta.
+* **Talento de Classe — Feitiços em Prontidão (Mágico):** Com um ritual, prepara até três feitiços que conhece; fica *confuso* até liberá-los. Com uma ação, libera os três, que fazem efeito um após o outro, na ordem que preferir. Depois de usar este talento, perde acesso a ele até repousar.
+* **5ª Tradição Descoberta:** **Psicomancia** *(Concentração e autocontrole)*
+* **Feitiços Aprendidos:** Um de Mestre e dois de Novato.
+  * **Conjurar Elemental de Fogo** *(Piromancia Mestre, 1 conjuração)*:
+    * **Alcance:** 5 metros
+    * **Alvo:** Um espaço vazio de Tamanho 2 a até 5 metros.
+    * **Duração:** 1 hora
+    * **Efeito:** Chamas aparecem no espaço-alvo e assumem uma forma de serpente. O elemental de fogo se torna seu companheiro controlado. O efeito termina antecipadamente se ele ficar incapacitado.
 
-### 🧠 Nível 8: Suporte e Análise de Combate (Acadêmico)
+#### Tradição: Psicomancia
 
-* **Vida:** +12
-* **Talento de Classe — Conselho Crítico:**
-  * *Funcionamento:* Quando vir uma criatura (aliado) fazer uma rolagem de atributo, você pode usar uma reação para orientá-la. Ao ajudar, o alvo faz a rolagem com uma quantidade de **dádivas igual ao seu modificador de Intelecto** (ex: +3 dádivas no Intelecto 13).
-  * *Usos:* 4 vezes por descanso (metade do nível).
-* **Talento de Classe — Expor Fraqueza:**
-  * *Funcionamento:* Sempre que fizer uma rolagem para atacar uma criatura, você pode fazer simultaneamente uma rolagem de Intelecto.
-    * *Sucesso em ambas:* O ataque causa **+2d6 de dano extra**.
-    * *Sucesso apenas no Intelecto:* O alvo fica **vulnerável** até o final do seu próximo turno.
-    * *Fracasso em ambas:* Você perde o acesso a este talento até obter um sucesso em uma rolagem de sorte (*sorte encerra*).
+* **Talento — Telepatia (Mágico):** Permite comunicar-se mentalmente com qualquer criatura, podendo sussurrar, falar ou gritar. A comunicação é bidirecional.
+* **Feitiço — Cura Psíquica 2x** *(Psicomancia Novato, 6 conjurações - 3 por seleção)*:
+  * **Alvo:** O conjurador.
+  * **Efeito:** O conjurador domina o próprio corpo através do Inteligência e **cura 3d6 de dano** OU **recupera 1d6 de Vida**.
+
+> Observação: registrar dois feitiços de Novato no grimório (Repetir os existentes) e remover os aprendidos pela tradição Psicomancia (Cura Psíquica 2x).
+
+### 🧠 Nível 8: Sobrecarga Arcana (Arquimago)
+
+* **Vida:** +6
+* **Talento de Classe — Sobrecarregar (Mágico):** Ao conjurar um feitiço de efeito imediato, pode adiar o efeito para o final da rodada. Se o fizer, rola duas vezes e escolhe o melhor resultado para todos os efeitos variáveis do feitiço (dano, cura, distâncias etc.).
+* **Feitiços de Assinatura:** Adiciona um feitiço de Especialista à lista.
+* **Feitiços Aprendidos:** Um de Mestre.
+  * **Conjurar Elemental de Água** *(Hidromancia Mestre, 1 conjuração)*:
+    * **Alcance:** 5 metros
+    * **Alvo:** Um espaço vazio de Tamanho 2 a até 5 metros.
+    * **Duração:** 1 hora
+    * **Efeito:** Água inunda o espaço-alvo e assume a forma de uma serpente. O elemental de água se torna seu companheiro controlado. O efeito termina antecipadamente se ele ficar incapacitado.
 
 ### 🧙‍♂️ Nível 9: Genialidade Arcana (Mago)
 
 * **Vida:** +4
-* **Talento de Classe — Gênio Mágico:** após cada descanso, escolha **1 feitiço de Novato**, **1 de Especialista** e **1 de Mestre** que você conheça e some a quantidade normal de conjurações por descanso a quantidde total de conjurações desses três feitiços.
-* **Grimório e Feitiços:**
-  * **Expansão do Grimório:** Adiciona **1 feitiço de estágio Mestre** de qualquer tradição ao seu Grimório.
-  * **Novo Feitiço Aprendido:** Aprende **1 feitiço de estágio Mestre** de qualquer tradição descoberta.
+* **Talento de Classe — Gênio Mágico:** Após cada repouso, escolha um feitiço aprendido de cada estágio (Novato, Especialista e Mestre) e acrescente a cada um sua quantidade normal de conjurações.
+* **Feitiços Aprendidos:** Um de Mestre.
+  * **Conjurar Elemental de Ar** *(Aeromancia Mestre, 1 conjuração)*:
+    * **Alcance:** 5 metros
+    * **Alvo:** Um espaço vazio de Tamanho 2 a até 5 metros.
+    * **Duração:** 1 hora
+    * **Efeito:** Um som uivante emerge do espaço-alvo como um vórtice de ventos estalando com raios e formando um elemental de ar. O elemental de ar se torna seu companheiro controlado. O efeito termina antecipadamente se ele ficar incapacitado.
+* **Expansão do Grimório:** 1 feitiço adicional de Mestre.
+  * **Mente Sobre Matéria** *(Psicomancia Mestre, 3 conjurações)*:
+    * **Alvo:** O conjurador
+    * **Efeito:** Cura **6d6 de dano** e recupera *2d6 de vida* ou cura uma *infecção* ou encerra uma *aflição*.
 
-### 🏛️ Nível 10: O Supremo Intelecto (Acadêmico)
+### 🏛️ Nível 10: Domínio Absoluto (Arquimago)
 
-* **Vida:** +12
-* **Bônus de Dano:** Sobe para **+2d6**.
-* **Talento de Classe — Batalha de Intelectos:** Você pode usar uma ação para desafiar um adversário a uma batalha de intelectos. Escolha um inimigo a até 5 metros de distância. Se o alvo puder ver e ouvir você, ele faz uma rolagem de Intelecto. Em um sucesso, o inimigo fica imune a este talento por 24 horas. Em um fracasso, o inimigo deve entrar na sua batalha de intelectos. A batalha de intelectos dura até você ou o inimigo serem prejudicados por um efeito que não tenha sido produzido por este talento, ou até vocês não mais poderem ouvir ou ver um ao outro. Ao final de cada rodada, você e o inimigo fazem uma rolagem de Intelecto contra o Intelecto um do outro. Se ambas as rolagens forem bem-sucedidas, nada acontece. Se um for bem-sucedido, o outro sofre dano igual ao valor de Intelecto de quem teve sucesso. Se ambos fracassarem, cada um sofre dano igual à metade do valor de Intelecto do outro.
-* **Talento de Classe — Triunfo do Intelecto:**
-  * *Mente Inviolável:* Você é **imune à aflição Intelecto Debilitado** e impõe **1 revés em rolagens feitas contra o seu Intelecto e a sua Vontade**. Quando for fazer uma rolagem de sorte, você pode optar por fazer uma rolagem de Intelecto no lugar. Ao usar essa capacidade, você perde acesso a ela até o próximo descanso.
+* **Vida:** +6
+* **Talento de Classe — Globo Invulnerável (Mágico):** Reação quando um inimigo atacar ou usar um efeito mágico. Um campo invisível de energia com **Vida 100** o cerca e o levanta no ar; dano ou perda de Vida de ataques e efeitos mágicos vão para o campo. Enquanto o campo estiver intacto, pode voar. Depois de usar, perde acesso ao talento por 1 minuto.
+* **Feitiços de Assinatura:** Adiciona um feitiço de qualquer estágio à lista.
+* **Feitiço Aprendido:** Um de Mestre.
+  * **Conjurar Elemental de Terra** *(Geomancia Mestre, 1 conjuração)*:
+    * **Alcance:** 5 metros
+    * **Alvo:** Um espaço vazio de Tamanho 2 no chão a até 5 metros.
+    * **Duração:** 1 hora
+    * **Efeito:** Um ribombar e rangido profundo ressoa da terra quando, elevando o solo no espaço, ergue-se uma figura humanoide brutamontes, feita de terra e pedras e fazendo poeira por toda parte. O elemental de terra se torna seu companheiro controlado. O efeito termina antecipadamente se ele ficar incapacitado.
 
 ## 9. Estratégia e Resumo
 
 ### 💡 **Sinergia Tática no Nível 10:**
-Com a combinação de **Magista + Mago + Acadêmico**, Omar se torna um estrategista absoluto em combate. Ele ataca e conjura usando seu **Intelecto elevado**, aplica **Dádivas** constantes em suas rolagens, causa dano macivo expurgando fraquezas, usa seus **4 elementos** com versatilidade, dobra o número de magias com o **Gênio Mágico** e mantém suporte completo sem gastar ações no seu turno através dos feitiços de **Evocação** do Grimório.
+
+Com as trilhas de **Magista, Mago e Arquimago**, Omar conjura os quatro elementais na ordem **Fogo → Água → Ar → Terra**. **Feitiços de Assinatura** podem recuperar conjurações mediante sucesso em sorte. **Sobrecarregar** melhora os efeitos variáveis de feitiços imediatos. **Feitiços em Prontidão** libera até três feitiços em uma única ação. **Globo Invulnerável** dá proteção enquanto os elementais lutam. **Gênio Mágico** dá conjurações extras aos feitiços escolhidos. As sílabas de **Evocação** oferecem cura e dádivas aos ouvintes sem utilizar ação. Usa opções como **Cura Psíquica**, **Cura Moderada**, **Cura Maior**, acessadas pelo grimório. Com a aquisição da tradição **Psicomancia** na trilha de **Arquimago**, ganha mais dois feitiços de Novato **Cura Psíquica 2x** permitindo aumentar as conjurações dos feitiços de *Novato* do grimório (pegando-os uma segunda vez).
+
+### 📖 Expansões do grimório
+
+Para os espaços de Especialista (níveis 4 e 6) e de Mestre (nível 9). A aprendizagem por avanço de trilha exige uma tradição descoberta; as adições do **Grimório de Mago** podem vir de quaisquer tradições e ser acessadas pela troca de feitiços. A partir do nível 6, **Queimar a Página** também permite conjurar um feitiço do livro como inscrição.
 
 ### 📊 Tabela de Evolução e Progressão de Atributos (Níveis 1 a 10)
 
-| **Nível** | **Trilha** | **Estágio** | **Vida adquirida** | **Total de vida** | **Pontos de atributos adquiridos**  | **Atributos**                                    |
-|:---------:|:----------:|:------------:|:-----------------:|:-----------------:|:-----------------------------------:|:------------------------------------------------:|
-| **1**     | Magista    | Novato       | 12                | 12                | — *(Atributos Iniciais)*            | Força 10, Agilidade 10, Intelecto 12, Vontade 11 |
-| **2**     | Magista    | Novato       | +2                | 14                | 0                                   | Força 10, Agilidade 10, Intelecto 12, Vontade 11 |
-| **3**     | Mago       | Especialista | +4                | 18                | **+2** (Intelecto e Vontade)        | Força 10, Agilidade 10, Intelecto 13, Vontade 12 |
-| **4**     | Mago       | Especialista | +4                | 22                | 0                                   | Força 10, Agilidade 10, Intelecto 13, Vontade 12 |
-| **5**     | Magista    | Novato       | +2                | 24                | 0                                   | Força 10, Agilidade 10, Intelecto 13, Vontade 12 |
-| **6**     | Mago       | Especialista | +4                | 28                | 0                                   | Força 10, Agilidade 10, Intelecto 13, Vontade 12 |
-| **7**     | Acadêmico  | Mestre       | +12               | 40                | **+3** (Força, Intelecto e Vontade) | Força 11, Agilidade 10, Intelecto 14, Vontade 13 |
-| **8**     | Acadêmico  | Mestre       | +12               | 52                | 0                                   | Força 11, Agilidade 10, Intelecto 14, Vontade 13 |
-| **9**     | Mago       | Especialista | +4                | 56                | 0                                   | Força 11, Agilidade 10, Intelecto 14, Vontade 13 |
-| **10**    | Acadêmico  | Mestre       | +12               | 68                | 0                                   | Força 11, Agilidade 10, Intelecto 14, Vontade 13 |
+| **Nível** | **Trilha** | **Estágio** | **Vida adquirida** | **Total de vida** | **Pontos de atributos adquiridos**     | **Atributos**                                       |
+|:---------:|:----------:|:------------:|:-----------------:|:-----------------:|:--------------------------------------:|:---------------------------------------------------:|
+| **1**     | Magista    | Novato       | 12                | 12                | — *(Atributos Iniciais)*               | Força 10, Agilidade 10, Inteligência 11, Vontade 12 |
+| **2**     | Magista    | Novato       | +2                | 14                | 0                                      | Força 10, Agilidade 10, Inteligência 11, Vontade 12 |
+| **3**     | Mago       | Especialista | +4                | 18                | **+2** (Inteligência e Vontade)        | Força 10, Agilidade 10, Inteligência 12, Vontade 13 |
+| **4**     | Mago       | Especialista | +4                | 22                | 0                                      | Força 10, Agilidade 10, Inteligência 12, Vontade 13 |
+| **5**     | Magista    | Novato       | +2                | 24                | 0                                      | Força 10, Agilidade 10, Inteligência 12, Vontade 13 |
+| **6**     | Mago       | Especialista | +4                | 28                | 0                                      | Força 10, Agilidade 10, Inteligência 12, Vontade 13 |
+| **7**     | Arquimago  | Mestre       | +6                | 34                | **+3** (Força, Inteligência e Vontade) | Força 11, Agilidade 10, Inteligência 13, Vontade 14 |
+| **8**     | Arquimago  | Mestre       | +6                | 40                | 0                                      | Força 11, Agilidade 10, Inteligência 13, Vontade 14 |
+| **9**     | Mago       | Especialista | +4                | 44                | 0                                      | Força 11, Agilidade 10, Inteligência 13, Vontade 14 |
+| **10**    | Arquimago  | Mestre       | +6                | 50                | 0                                      | Força 11, Agilidade 10, Inteligência 13, Vontade 14 |
